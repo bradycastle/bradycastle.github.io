@@ -93,14 +93,15 @@ footer{color:var(--dim);font-size:14px;padding:30px 0 40px}
 .sb-btn:hover{background:#5aa8ff}
 @media(max-width:760px){.sb-id span{display:none}}
 @media(max-width:520px){.sb-btn{display:none}}
+.bclogo{height:42px;width:auto;margin:-4px 0}
+footer .bclogo{height:76px;margin:0}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <div class="sb-top"><div class="sb-in">
   <a class="sb-studio" href="index.html" aria-label="Brady Castle home">
-    <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path fill="#2ee6c9" d="M3 29V11h4v4h3v-4h4v4h4v-4h4v4h3v-4h4v18H19v-7a3 3 0 0 0-6 0v7z"/><path fill="#45b8ff" d="M14 3h6l-3 2.5z M13 3h1v8h-1z"/></svg>
-    Brady Castle
+    <img class="bclogo" src="img/brady-castle-logo.png" alt="Brady Castle" width="425" height="227">
   </a>
   <nav aria-label="Studio">
     <a class="on" href="index.html">Games</a>
